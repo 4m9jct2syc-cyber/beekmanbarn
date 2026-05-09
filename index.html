@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Beekman Beverage Barn</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: white;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: url('https://images.unsplash.com/photo-1604017011826-d3b4f1c7c1f5?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .overlay {
+      background: rgba(0,0,0,0.6);
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 60px;
+      margin: 0;
+    }
+
+    p {
+      font-size: 20px;
+      color: #ddd;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: gold;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    .section {
+      padding: 60px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hero">
+    <div class="overlay"></div>
+
+    <div class="content">
+      <h1>Beekman Beverage Barn</h1>
+      <p>Cold Beer • Local Drinks • Poughquag, NY</p>
+      <button class="btn">Visit Us Today</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Family Owned • Great Prices • Huge Selection</h2>
+    <p>One of the best local beverage stores in the area.</p>
+  </div>
+
+</body>
+</html>
